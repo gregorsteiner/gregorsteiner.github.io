@@ -11,12 +11,19 @@ author_profile: true
 
 ## Working Papers
 
-* **Possibilistic Instrumental Variable Regression**  
-  with Jeremie Houssineau and Mark Steel  
-  [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]
+* **Inference on Counterfactual Distributions using Martingale Posteriors**  
+  In preparation  
+  with Mark Steel  
+* **Scalable Multivariate Martingale Posteriors**  
+  The 9th Workshop on Tractable Probabilistic Models  
+  with David Huk and Mark Steel  
 
 ## Peer-reviewed Publications
 
+* **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
+  UAI 2026, forthcoming  
+  with Jeremie Houssineau and Mark Steel  
+  [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   Journal of Applied Econometrics, forthcoming  
   with Mark Steel  
