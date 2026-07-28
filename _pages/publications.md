@@ -13,16 +13,16 @@ author_profile: true
 
 * **Inference on Counterfactual Distributions using Martingale Posteriors**  
   **Gregor Steiner**, Mark Steel  
-  In preparation  
+  [[arXiv](https://arxiv.org/abs/2607.24143)] [[Code](https://github.com/gregorsteiner/CausalMP)]   
 * **Scalable Multivariate Martingale Posteriors**  
   **Gregor Steiner**, David Huk, Mark Steel  
-  *The 9th Workshop on Tractable Probabilistic Models*  
+  *The 9th Workshop on Tractable Probabilistic Models @ UAI 2026*  
 
 ## Peer-reviewed Publications
 
 * **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
   **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
-  *UAI 2026*, forthcoming  
+  *Uncertainty in Artificial Intelligence (UAI), 2026*  
   [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
