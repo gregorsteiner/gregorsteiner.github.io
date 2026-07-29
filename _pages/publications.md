@@ -16,13 +16,13 @@ author_profile: true
   [[arXiv](https://arxiv.org/abs/2607.24143)] [[Code](https://github.com/gregorsteiner/CausalMP)]   
 * **Scalable Multivariate Martingale Posteriors**  
   **Gregor Steiner**, David Huk, Mark Steel  
-  *The 9th Workshop on Tractable Probabilistic Models @ UAI 2026*  
+  *The 9th Workshop on Tractable Probabilistic Modeling @ UAI 2026*  
 
 ## Peer-reviewed Publications
 
 * **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
   **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
-  *Uncertainty in Artificial Intelligence (UAI), 2026*  
+  *Uncertainty in Artificial Intelligence (UAI)*, 2026  
   [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
@@ -31,7 +31,7 @@ author_profile: true
 
 ## Discussion Contributions
 
-* **Gregor Steiner and Mark Steel’s contribution to the Discussion of ‘Parameterizing and Simulating from Causal Models’ by Evans and Didelez**  
+* **Contribution to the Discussion of ‘Parameterizing and Simulating from Causal Models’ by Evans and Didelez**  
   **Gregor Steiner**, Mark Steel  
   *Journal of the Royal Statistical Society Series B*, 86(3), 580–582  
   [[Journal](https://doi.org/10.1093/jrsssb/qkae021)] [[Code](https://github.com/gregorsteiner/Evans_Didelez_2023)]

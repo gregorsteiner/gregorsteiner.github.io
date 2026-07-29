@@ -17,7 +17,7 @@ I am looking for postdoctoral or industry research positions related to causal i
 
 * **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
   **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
-  *Uncertainty in Artificial Intelligence (UAI), 2026*  
+  *Uncertainty in Artificial Intelligence (UAI)*, 2026  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
   *Journal of Applied Econometrics*, forthcoming
