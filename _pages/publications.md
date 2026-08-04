@@ -26,7 +26,7 @@ author_profile: true
   [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
-  *Journal of Applied Econometrics*, 41(5), 669-683
+  *Journal of Applied Econometrics*, 41(5), 669-683  
   [[Journal](https://doi.org/10.1002/jae.70070)] [[arXiv](https://arxiv.org/abs/2504.13520)] [[Code](https://github.com/gregorsteiner/gIVBMA-Code)] [[Julia package](https://github.com/gregorsteiner/gIVBMA.jl)]
 
 ## Discussion Contributions
