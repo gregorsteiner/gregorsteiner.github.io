@@ -23,7 +23,7 @@ author_profile: true
 * **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
   **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
   *Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence*, PMLR 337:6537–6553, 2026  
-  [[Proceedings](https://proceedings.mlr.press/v337/steiner26a.html)][[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
+  [[Proceedings](https://proceedings.mlr.press/v337/steiner26a.html)] [[arXiv](https://arxiv.org/abs/2511.16029)] [[Code](https://github.com/gregorsteiner/PossibilisticIV)]  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
   *Journal of Applied Econometrics*, 41(5), 669–683, 2026  
