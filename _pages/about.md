@@ -20,6 +20,16 @@ I am looking for postdoctoral or industry research positions related to causal i
   *Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence*, PMLR 337:6537–6553, 2026  
 * **Bayesian Model Averaging in Causal Instrumental Variable Models**  
   **Gregor Steiner**, Mark Steel  
-  *Journal of Applied Econometrics*, 41(5), 669–683, 2026
+  *Journal of Applied Econometrics*, 41(5):669–683, 2026
 
 See my [publications page](/publications/) for the full list.
+
+<script>
+  // Open all external links in the page content in a new tab.
+  document.querySelectorAll('.page__content a[href^="http"]').forEach(function (a) {
+    if (a.hostname !== window.location.hostname) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    }
+  });
+</script>
