@@ -35,13 +35,3 @@ author_profile: true
   **Gregor Steiner**, Mark Steel  
   *Journal of the Royal Statistical Society Series B*, 86(3):580–582, 2024  
   [[Journal](https://doi.org/10.1093/jrsssb/qkae021)] [[Code](https://github.com/gregorsteiner/Evans_Didelez_2023)]
-
-<script>
-  // Open all external links in the page content in a new tab.
-  document.querySelectorAll('.archive a[href^="http"]').forEach(function (a) {
-    if (a.hostname !== window.location.hostname) {
-      a.setAttribute('target', '_blank');
-      a.setAttribute('rel', 'noopener');
-    }
-  });
-</script>
