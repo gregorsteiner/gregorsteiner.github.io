@@ -11,7 +11,7 @@ I am a PhD student at the University of Warwick, supervised by [Mark Steel](http
 
 From September 2025 to February 2026, I was a visiting researcher at Nanyang Technological University Singapore, hosted by [Jeremie Houssineau](https://jeremiehoussineau.com/), where I worked on causal inference through the lens of possibility theory.
 
-I am looking for postdoctoral or industry research positions related to causal inference or probabilistic machine learning, to start in 2027. Feel free to [get in touch](mailto:gregor.steiner@warwick.ac.uk) if you think I might be a good fit.
+I will be on the job market for postdoc or industry research positions in 2027. Feel free to [get in touch](mailto:gregor.steiner@warwick.ac.uk) if you think I might be a good fit.
 
 ## Selected publications
 

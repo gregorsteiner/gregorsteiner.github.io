@@ -16,7 +16,8 @@ author_profile: true
   [[arXiv](https://arxiv.org/abs/2607.24143)] [[Code](https://github.com/gregorsteiner/CausalMP)]   
 * **Scalable Multivariate Martingale Posteriors**  
   **Gregor Steiner**, David Huk, Mark Steel  
-  Accepted at *The 9th Workshop on Tractable Probabilistic Modeling @ UAI 2026*  
+  *The 9th Workshop on Tractable Probabilistic Modeling @ UAI 2026*  
+  [[OpenReview](https://openreview.net/forum?id=CwQQV9Dpg3)] [[Code](https://github.com/gregorsteiner/MMP)]  
 
 ## Peer-reviewed Publications
 
