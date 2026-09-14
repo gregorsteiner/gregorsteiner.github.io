@@ -5,11 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-## Working Papers
+### Working Papers
 
 * **Inference on Counterfactual Distributions using Martingale Posteriors**  
   **Gregor Steiner**, Mark Steel  
@@ -19,7 +15,7 @@ author_profile: true
   *The 9th Workshop on Tractable Probabilistic Modeling @ UAI 2026*  
   [[OpenReview](https://openreview.net/forum?id=CwQQV9Dpg3)] [[Code](https://github.com/gregorsteiner/MMP)]  
 
-## Peer-reviewed Publications
+### Peer-reviewed Publications
 
 * **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
   **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
@@ -30,7 +26,7 @@ author_profile: true
   *Journal of Applied Econometrics*, 41(5):669–683, 2026  
   [[Journal](https://doi.org/10.1002/jae.70070)] [[arXiv](https://arxiv.org/abs/2504.13520)] [[Code](https://github.com/gregorsteiner/gIVBMA-Code)] [[Julia package](https://github.com/gregorsteiner/gIVBMA.jl)]
 
-## Discussion Contributions
+### Discussion Contributions
 
 * **Contribution to the Discussion of ‘Parameterizing and Simulating from Causal Models’ by Evans and Didelez**  
   **Gregor Steiner**, Mark Steel  

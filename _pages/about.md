@@ -13,13 +13,10 @@ From September 2025 to February 2026, I was a visiting researcher at Nanyang Tec
 
 I will be on the job market for postdoc or industry research positions in 2027. Feel free to [get in touch](mailto:gregor.steiner@warwick.ac.uk) if you think I might be a good fit.
 
-## Selected publications
+## Contact
 
-* **Possibilistic Instrumental Variable Regression with Potentially Invalid Instruments**  
-  **Gregor Steiner**, Jeremie Houssineau, Mark Steel  
-  *Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence*, PMLR 337:6537–6553, 2026  
-* **Bayesian Model Averaging in Causal Instrumental Variable Models**  
-  **Gregor Steiner**, Mark Steel  
-  *Journal of Applied Econometrics*, 41(5):669–683, 2026
+gregor.steiner [at] warwick.ac.uk  
+Department of Statistics  
+University of Warwick  
+CV4 7AL Coventry, UK
 
-See my [publications page](/publications/) for the full list.
