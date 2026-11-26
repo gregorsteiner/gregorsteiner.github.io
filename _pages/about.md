@@ -15,7 +15,7 @@ I will be on the job market for postdoc or industry research positions in 2027. 
 
 ## Contact
 
-[first name] [dot] [surname] [at] warwick.ac.uk  
+gregor.steiner [at] warwick.ac.uk  
 Department of Statistics  
 University of Warwick  
 CV4 7AL Coventry, UK
